@@ -228,6 +228,6 @@ Items live in `public/js/items/<category>.js`. Each entry looks like this:
 
 ## Author
 
-Made by [JxViii](https://github.com/JxViii).
+Made by [JxViii](https://github.com/JxViii), EnricXV & Arteche (EUW Server).
 
 *Wild Rift Build Calculator isn't endorsed by Riot Games and doesn't reflect the views or opinions of Riot Games or anyone officially involved in producing or managing Riot Games properties. League of Legends: Wild Rift and Riot Games are trademarks or registered trademarks of Riot Games, Inc.*
